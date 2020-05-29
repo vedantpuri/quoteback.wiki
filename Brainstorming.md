@@ -4,3 +4,4 @@ Ideas for FB Messenger Hackathon
 - Sign language interpreter
 - GIF recommender (Same idea as 1 but uses existing GIF collection and recommends GIF/meme based on user text)
 - Message dictation (unsure if exists). Trigger warning to switch to dictation if driving.
+- Depression countering bot
