@@ -1,5 +1,0 @@
-- That's what she said
-- Let me in
-- Shut up and take my money
-- Gordon Ramsay meme
-- Bitch please meme
