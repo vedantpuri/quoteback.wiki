@@ -7,3 +7,4 @@ Ideas for FB Messenger Hackathon
 - Depression countering bot
 - Corona stats depending on area
 - Time/Location/Event recognition
+- Urgent medical aid notification (Suggest medical aid organization pages on FB or alert nearby online users)
