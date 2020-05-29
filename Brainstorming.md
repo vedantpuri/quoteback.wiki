@@ -2,3 +2,4 @@ Ideas for FB Messenger Hackathon
 
 - Suggest memes (10 templates) based on other user replies.
 - Sign language interpreter
+- GIF recommender (Same idea as 1 but uses existing GIF collection and recommends GIF/meme based on user text)
