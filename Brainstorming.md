@@ -6,3 +6,4 @@ Ideas for FB Messenger Hackathon
 - Message dictation (unsure if exists). Trigger warning to switch to dictation if driving.
 - Depression countering bot
 - Corona stats depending on area
+- Time/Location/Event recognition
