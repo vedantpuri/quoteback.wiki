@@ -1,1 +1,1 @@
-Welcome to the memeply wiki!
+Welcome to the quoteback wiki!
