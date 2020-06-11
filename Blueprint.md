@@ -1,4 +1,3 @@
-# Blueprint
 Current plan of how things will flow. This is by no means final and is open to change.
 
 ## Training Pipeline
